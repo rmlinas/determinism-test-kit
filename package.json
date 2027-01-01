@@ -1,0 +1,38 @@
+{
+  "name": "determinism-test-kit",
+  "version": "0.1.0",
+  "description": "Repeat asynchronous trials and compare selected result fields across scenarios.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./select": {
+      "types": "./select.d.ts",
+      "import": "./src/select.mjs"
+    }
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "select.d.ts",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.mjs\"",
+    "typecheck": "tsc -p tsconfig.json",
+    "check:consumer": "node test/consumer/check.mjs"
+  },
+  "devDependencies": {
+    "typescript": "~5.7.3"
+  }
+}

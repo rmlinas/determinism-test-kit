@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "baseUrl": ".",
+    "paths": {
+      "determinism-test-kit": ["./index.d.ts"],
+      "determinism-test-kit/select": ["./select.d.ts"]
+    }
+  },
+  "include": ["index.d.ts", "select.d.ts", "test/types/**/*.ts"]
+}
